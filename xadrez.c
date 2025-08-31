@@ -1,31 +1,26 @@
 #include <stdio.h>
 
-int main() {\
+int main() {
     int torre, bispo, rainha;
 
-    printf("Movimento da torre:\n");
+    printf("Movimento da Torre:\n");
     torre = 1;
-    while (torre <= 5)
-    {
+    while (torre <= 5) {
         printf("Direita\n");
         torre++;
     }
 
-    printf("Movimento do bispo:\n");
+    printf("\nMovimento do Bispo:\n");
     bispo = 1;
-    do
-    {
+    do {
         printf("Cima, Direita\n");
         bispo++;
     } while (bispo <= 5);
     
-    printf("Movimento da rainha:\n");
-    rainha = 1;
-    
-    for (rainha = 1; rainha <= 8; rainha++)
-    {
+    printf("\nMovimento da Rainha:\n");
+    for (rainha = 1; rainha <= 8; rainha++) {
         printf("Esquerda\n");
     }
 
-    
+    return 0;
 }
